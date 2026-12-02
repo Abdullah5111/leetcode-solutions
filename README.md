@@ -128,6 +128,7 @@ Each file is named `<4-digit-problem-number>_<snake_case_title>.py` and contains
 | 645 | Set Mismatch | Easy | [0645_set_mismatch.py](./0645_set_mismatch.py) |
 | 680 | Valid Palindrome II | Easy | [0680_valid_palindrome_ii.py](./0680_valid_palindrome_ii.py) |
 | 704 | Binary Search | Easy | [0704_binary_search.py](./0704_binary_search.py) |
+| 739 | Daily Temperatures | Medium | [0739_daily_temperatures.py](./0739_daily_temperatures.py) |
 | 744 | Find Smallest Letter Greater Than Target | Easy | [0744_find_smallest_letter_greater_than_target.py](./0744_find_smallest_letter_greater_than_target.py) |
 | 771 | Jewels and Stones | Easy | [0771_jewels_and_stones.py](./0771_jewels_and_stones.py) |
 | 807 | Max Increase to Keep City Skyline | Medium | [0807_max_increase_keeping_skyline.py](./0807_max_increase_keeping_skyline.py) |
