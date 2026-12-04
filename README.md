@@ -103,6 +103,7 @@ Each file is named `<4-digit-problem-number>_<snake_case_title>.py` and contains
 | 287 | Find the Duplicate Number | Medium | [0287_find_the_duplicate_number.py](./0287_find_the_duplicate_number.py) |
 | 300 | Longest Increasing Subsequence | Medium | [0300_longest_increasing_subsequence.py](./0300_longest_increasing_subsequence.py) |
 | 322 | Coin Change | Medium | [0322_coin_change.py](./0322_coin_change.py) |
+| 326 | Power of Three | Easy | [0326_power_of_three.py](./0326_power_of_three.py) |
 | 338 | Counting Bits | Easy | [0338_counting_bits.py](./0338_counting_bits.py) |
 | 344 | Reverse String | Easy | [0344_reverse_string.py](./0344_reverse_string.py) |
 | 345 | Reverse Vowels of a String | Easy | [0345_reverse_vowels_of_a_string.py](./0345_reverse_vowels_of_a_string.py) |
