@@ -115,6 +115,7 @@ Each file is named `<4-digit-problem-number>_<snake_case_title>.py` and contains
 | 387 | First Unique Character in a String | Easy | [0387_first_unique_character_in_a_string.py](./0387_first_unique_character_in_a_string.py) |
 | 392 | Is Subsequence | Easy | [0392_is_subsequence.py](./0392_is_subsequence.py) |
 | 394 | Decode String | Medium | [0394_decode_string.py](./0394_decode_string.py) |
+| 404 | Sum of Left Leaves | Easy | [0404_sum_of_left_leaves.py](./0404_sum_of_left_leaves.py) |
 | 409 | Longest Palindrome | Easy | [0409_longest_palindrome.py](./0409_longest_palindrome.py) |
 | 412 | Fizz Buzz | Easy | [0412_fizz_buzz.py](./0412_fizz_buzz.py) |
 | 415 | Add Strings | Easy | [0415_add_strings.py](./0415_add_strings.py) |
