@@ -120,6 +120,7 @@ Each file is named `<4-digit-problem-number>_<snake_case_title>.py` and contains
 | 412 | Fizz Buzz | Easy | [0412_fizz_buzz.py](./0412_fizz_buzz.py) |
 | 415 | Add Strings | Easy | [0415_add_strings.py](./0415_add_strings.py) |
 | 448 | Find All Numbers Disappeared in an Array | Easy | [0448_find_all_numbers_disappeared_in_an_array.py](./0448_find_all_numbers_disappeared_in_an_array.py) |
+| 495 | Teemo Attacking | Easy | [0495_teemo_attacking.py](./0495_teemo_attacking.py) |
 | 496 | Next Greater Element I | Easy | [0496_next_greater_element_i.py](./0496_next_greater_element_i.py) |
 | 509 | Fibonacci Number | Easy | [0509_fibonacci_number.py](./0509_fibonacci_number.py) |
 | 535 | Encode and Decode TinyURL | Medium | [0535_encode_and_decode_tinyurl.py](./0535_encode_and_decode_tinyurl.py) |
