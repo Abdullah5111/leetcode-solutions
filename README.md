@@ -126,6 +126,7 @@ Each file is named `<4-digit-problem-number>_<snake_case_title>.py` and contains
 | 535 | Encode and Decode TinyURL | Medium | [0535_encode_and_decode_tinyurl.py](./0535_encode_and_decode_tinyurl.py) |
 | 541 | Reverse String II | Easy | [0541_reverse_string_ii.py](./0541_reverse_string_ii.py) |
 | 543 | Diameter of Binary Tree | Easy | [0543_diameter_of_binary_tree.py](./0543_diameter_of_binary_tree.py) |
+| 561 | Array Partition | Easy | [0561_array_partition.py](./0561_array_partition.py) |
 | 572 | Subtree of Another Tree | Easy | [0572_subtree_of_another_tree.py](./0572_subtree_of_another_tree.py) |
 | 605 | Can Place Flowers | Easy | [0605_can_place_flowers.py](./0605_can_place_flowers.py) |
 | 645 | Set Mismatch | Easy | [0645_set_mismatch.py](./0645_set_mismatch.py) |
