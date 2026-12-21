@@ -128,6 +128,7 @@ Each file is named `<4-digit-problem-number>_<snake_case_title>.py` and contains
 | 543 | Diameter of Binary Tree | Easy | [0543_diameter_of_binary_tree.py](./0543_diameter_of_binary_tree.py) |
 | 561 | Array Partition | Easy | [0561_array_partition.py](./0561_array_partition.py) |
 | 572 | Subtree of Another Tree | Easy | [0572_subtree_of_another_tree.py](./0572_subtree_of_another_tree.py) |
+| 598 | Range Addition II | Easy | [0598_range_addition_ii.py](./0598_range_addition_ii.py) |
 | 605 | Can Place Flowers | Easy | [0605_can_place_flowers.py](./0605_can_place_flowers.py) |
 | 645 | Set Mismatch | Easy | [0645_set_mismatch.py](./0645_set_mismatch.py) |
 | 680 | Valid Palindrome II | Easy | [0680_valid_palindrome_ii.py](./0680_valid_palindrome_ii.py) |
