@@ -130,6 +130,7 @@ Each file is named `<4-digit-problem-number>_<snake_case_title>.py` and contains
 | 572 | Subtree of Another Tree | Easy | [0572_subtree_of_another_tree.py](./0572_subtree_of_another_tree.py) |
 | 598 | Range Addition II | Easy | [0598_range_addition_ii.py](./0598_range_addition_ii.py) |
 | 605 | Can Place Flowers | Easy | [0605_can_place_flowers.py](./0605_can_place_flowers.py) |
+| 643 | Maximum Average Subarray I | Easy | [0643_maximum_average_subarray_i.py](./0643_maximum_average_subarray_i.py) |
 | 645 | Set Mismatch | Easy | [0645_set_mismatch.py](./0645_set_mismatch.py) |
 | 680 | Valid Palindrome II | Easy | [0680_valid_palindrome_ii.py](./0680_valid_palindrome_ii.py) |
 | 704 | Binary Search | Easy | [0704_binary_search.py](./0704_binary_search.py) |
