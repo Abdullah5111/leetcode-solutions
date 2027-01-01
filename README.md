@@ -132,6 +132,7 @@ Each file is named `<4-digit-problem-number>_<snake_case_title>.py` and contains
 | 605 | Can Place Flowers | Easy | [0605_can_place_flowers.py](./0605_can_place_flowers.py) |
 | 643 | Maximum Average Subarray I | Easy | [0643_maximum_average_subarray_i.py](./0643_maximum_average_subarray_i.py) |
 | 645 | Set Mismatch | Easy | [0645_set_mismatch.py](./0645_set_mismatch.py) |
+| 657 | Robot Return to Origin | Easy | [0657_robot_return_to_origin.py](./0657_robot_return_to_origin.py) |
 | 680 | Valid Palindrome II | Easy | [0680_valid_palindrome_ii.py](./0680_valid_palindrome_ii.py) |
 | 704 | Binary Search | Easy | [0704_binary_search.py](./0704_binary_search.py) |
 | 739 | Daily Temperatures | Medium | [0739_daily_temperatures.py](./0739_daily_temperatures.py) |
